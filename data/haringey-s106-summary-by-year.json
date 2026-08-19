@@ -1,0 +1,41 @@
+{
+  "source": "Haringey Infrastructure Funding Statements 2021/22, 2022/23, 2023/24 - Table 1 'By Category', row totals (final column) only. Per-category breakdown not transcribed here, only the headline rows needed for the year-on-year trend.",
+  "source_urls": {
+    "2021/22": "https://haringey.gov.uk/sites/default/files/infrastructure_funding_statement_-_2021-22.pdf",
+    "2022/23": "https://haringey.gov.uk/sites/default/files/2024-10/infrastructure_funding_statement_2022-23.pdf",
+    "2023/24": "https://haringey.gov.uk/sites/default/files/2025-05/infrastructure-funding-statement-ifs-2023-24.pdf"
+  },
+  "extracted": "2026-08-19",
+  "note": "'retained_total' = received_not_allocated + allocated_not_spent, verified against the 2023/24 report's own printed 'retained at end of year' row (which matched this sum exactly, £12,175,726). The 2021/22 and 2022/23 reports do not print that summary row directly, so it is computed here the same way for consistency - not independently verified against a printed total for those two years.",
+  "years": [
+    {
+      "fy": "2021/22",
+      "entered_into_gbp": 2883598,
+      "received_gbp": 2792794,
+      "received_not_allocated_gbp": 7749629,
+      "allocated_not_spent_gbp": 4992939,
+      "spent_gbp": 1857602,
+      "retained_total_gbp": 12742568
+    },
+    {
+      "fy": "2022/23",
+      "entered_into_gbp": 5721631,
+      "received_gbp": 2162677,
+      "received_not_allocated_gbp": 3314263,
+      "allocated_not_spent_gbp": 9197702,
+      "spent_gbp": 1644029,
+      "retained_total_gbp": 12511965
+    },
+    {
+      "fy": "2023/24",
+      "entered_into_gbp": 11418961,
+      "received_gbp": 5007877,
+      "received_not_allocated_gbp": 4970151,
+      "allocated_not_spent_gbp": 7205575,
+      "spent_gbp": 6414114,
+      "retained_total_gbp": 12175726,
+      "retained_total_gbp_as_printed": 12175726
+    }
+  ],
+  "headline_pattern": "Total retained/unspent balance is roughly flat across all three years (~£12.2-12.7m) despite 'entered into' (new obligations) nearly quadrupling (£2.88m -> £5.72m -> £11.42m). Spend also rose in 2023/24 (£6.41m, driven substantially by one £4.32m item - the Ashley Road Depot council housing scheme), keeping the balance flat. If inflow keeps accelerating and spend doesn't keep pace, the next IFS (2024/25) is the one to check for whether the balance starts genuinely growing rather than cycling."
+}

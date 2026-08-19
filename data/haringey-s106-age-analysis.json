@@ -1,0 +1,61 @@
+{
+  "derived_from": "data/haringey-s106-register-2023-24.json",
+  "computed": "2026-08-19",
+  "methodology": "Age is computed as (2024 minus the year embedded in the planning reference, e.g. HGY/2017/2001 -> age 7). This is a PROXY, not a measured age: the planning reference year is when the application was submitted/granted, not when the S106 cash was actually received (which is usually triggered later, at commencement or occupation). True cash-receipt age is likely somewhat younger than this proxy suggests, but is not published anywhere in the IFS. State this caveat wherever the age figures are used - do not present '6.0 years' as a precise measured figure.",
+  "money_weighted_average_age_years": 6.0,
+  "total_analyzed_gbp": 7551697.02,
+  "age_distribution_all_statuses": {
+    "0-2_years_gbp": 696164.73,
+    "0-2_years_pct": 9,
+    "3-5_years_gbp": 1400401.36,
+    "3-5_years_pct": 19,
+    "6-10_years_gbp": 5439695.93,
+    "6-10_years_pct": 72,
+    "10plus_years_gbp": 15435.00,
+    "10plus_years_pct": 0
+  },
+  "age_distribution_not_allocated_only": {
+    "total_not_allocated_gbp": 4970150.60,
+    "0-2_years_gbp": 393426.23,
+    "0-2_years_pct": 8,
+    "3-5_years_gbp": 1292301.36,
+    "3-5_years_pct": 26,
+    "6-10_years_gbp": 3284423.01,
+    "6-10_years_pct": 66,
+    "10plus_years_gbp": 0,
+    "10plus_years_pct": 0
+  },
+  "oldest_unresolved_examples": [
+    {"planning_ref": "HGY/2008/1862", "age_years": 16, "site_address": "375, 377 & 379 High Road, N17", "category_raw": "Environmental Improvement", "amount_gbp": 15435.00, "status": "Allocated"},
+    {"planning_ref": "HGY/2015/1656", "age_years": 9, "site_address": "8 Williams Grove, N22", "category_raw": "Affordable Housing Contribution", "amount_gbp": 22400.00, "status": "Not Allocated"},
+    {"planning_ref": "HGY/2015/3102", "age_years": 9, "site_address": "624 High Road, N17", "category_raw": "Carbon Offsetting", "amount_gbp": 7803.00, "status": "Allocated"},
+    {"planning_ref": "HGY/2016/0988", "age_years": 8, "site_address": "56 Muswell Hill, N10", "category_raw": "Education Contribution", "amount_gbp": 127100.00, "status": "Not Allocated"},
+    {"planning_ref": "HGY/2016/3932", "age_years": 8, "site_address": "1 Station Square, Station Road, N17", "category_raw": "Landscaping Scheme", "amount_gbp": 225000.00, "status": "Not allocated"},
+    {"planning_ref": "HGY/2016/1719", "age_years": 8, "site_address": "Hale Wharf, Ferry Lane, N17", "category_raw": "Local Labour Contribution", "amount_gbp": 33172.97, "status": "Not allocated"},
+    {"planning_ref": "HGY/2016/1807", "age_years": 8, "site_address": "590-598 Green Lanes, N8", "category_raw": "Local Labour Contribution", "amount_gbp": 60137.36, "status": "Not allocated"}
+  ],
+  "category_allocation_rates_gbp": {
+    "Carbon Offsetting": {"total": 2449581.19, "allocated": 590702.92, "not_allocated": 1858878.27, "pct_allocated": 24},
+    "Open Space/Play": {"total": 2039982.03, "allocated": 1738738.50, "not_allocated": 301243.53, "pct_allocated": 85},
+    "Public Realm/Environment": {"total": 1336419.61, "allocated": 142105.00, "not_allocated": 1194314.61, "pct_allocated": 11},
+    "Employment/Skills": {"total": 884212.93, "allocated": 0, "not_allocated": 884212.93, "pct_allocated": 0},
+    "Affordable Housing": {"total": 526338.28, "allocated": 0, "not_allocated": 526338.28, "pct_allocated": 0},
+    "Education": {"total": 127100.00, "allocated": 0, "not_allocated": 127100.00, "pct_allocated": 0},
+    "Waste": {"total": 100000.00, "allocated": 100000.00, "not_allocated": 0, "pct_allocated": 100},
+    "Construction Mgmt/Other": {"total": 49266.56, "allocated": 0, "not_allocated": 49266.56, "pct_allocated": 0},
+    "Community/Other": {"total": 38796.42, "allocated": 10000.00, "not_allocated": 28796.42, "pct_allocated": 26}
+  },
+  "geographic_concentration_by_postcode_district_gbp": {
+    "N17": {"total": 5445922.32, "obligation_count": 46, "note": "Tottenham - among Haringey's most deprived wards"},
+    "N8": {"total": 559656.31, "obligation_count": 12},
+    "N15": {"total": 416025.15, "obligation_count": 10},
+    "N11": {"total": 406032.70, "obligation_count": 3},
+    "N22": {"total": 358280.04, "obligation_count": 13},
+    "N10": {"total": 127100.00, "obligation_count": 1},
+    "N6": {"total": 97838.00, "obligation_count": 4, "note": "Highgate - affluent; every obligation here is Carbon Offsetting, none affordable housing/open space"},
+    "N14": {"total": 2565.00, "obligation_count": 1},
+    "N2": {"total": 2137.50, "obligation_count": 1},
+    "N4": {"total": 1140.00, "obligation_count": 1},
+    "unresolved_no_postcode_in_address": {"total": 135000.00, "obligation_count": 1, "note": "Haringey Heartlands - area name only, no postcode in source address"}
+  }
+}
